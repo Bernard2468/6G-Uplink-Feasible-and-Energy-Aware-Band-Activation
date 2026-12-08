@@ -1,0 +1,22 @@
+.venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+results/*
+!results/.gitkeep
+# Small text evidence logs are version-controlled (provenance for the paper).
+!results/verification/
+!results/phase2/
+!results/phase3/
+# Raw per-path arrays are regenerable from the scripts and positions files.
+results/phase2/**/raw/
+results/phase3/**/raw/
+# Downloaded patch archives: their reviewed content is committed, not the archive.
+cmwave_phase2_patch_*.zip
+external/
+*.egg-info/
+.ipynb_checkpoints/
+
+# The manuscript, its figures and its tooling are kept outside git (author request, 2026-11-14).
+paper/
+scripts/paper/
